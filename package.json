@@ -1,0 +1,14 @@
+{
+  "name": "ontario-iptv-shop",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "images": "node scripts/pictures.mjs",
+    "dev": "next dev",
+    "build": "next build",
+    "serve": "node scripts/serve.mjs"
+  },
+  "dependencies": { "next": "16.5.3", "react": "19.3.1", "react-dom": "19.3.1" },
+  "devDependencies": { "sharp": "^0.35.6" }
+}
