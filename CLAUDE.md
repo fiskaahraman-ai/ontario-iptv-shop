@@ -55,3 +55,6 @@ City pages: /iptv-toronto/, /iptv-ottawa/, /iptv-mississauga/, /iptv-hamilton/, 
 - Offer: total in CAD large, cost per week small. Signature: Street check. CTA: "Ask for a free trial", "Get started".
 - Title pattern: "Keyword – local detail (City, ON)"; brand only on the home title.
 - Photo swap (main session, 2026-12-24): Pexels 4307912, 4545955, 4474009 and 5207535 were within 50 of IDs used elsewhere; replaced by 6964105, 11378024, 8790328, 28348054, plus 16686238 (Mississauga towers). Check any new Pexels ID against every image log (not within about 50).
+
+## Deploy (2026-12-25)
+Deployed by file upload: `node scripts/vercel-deploy.mjs ontario-iptv-shop --files` (the Vercel GitHub link is missing). For updates: rebuild, run the gates, commit and push here, then `node scripts/vercel-deploy.mjs ontario-iptv-shop --files --redeploy`. A git push alone does not deploy.
